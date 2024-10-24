@@ -26,3 +26,7 @@ https://docs.godotengine.org/en/stable/classes/class_displayserver.html#class-di
 
 https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.3.html#id4
 
+---
+https://www.youtube.com/watch?v=yWIH7hHfWyU
+https://www.youtube.com/watch?app=desktop&v=jWDrNAbps7Q
+https://www.youtube.com/watch?v=WvKWqx98Z10
